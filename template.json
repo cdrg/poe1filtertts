@@ -488,9 +488,44 @@
         "ssml_text": "<prosody rate='fast'>rare amulet</prosody>"
     },
     {
+        "path": "classes/base exotic unid t5.mp3",
+        "tts_text": "exotic base unid t5",
+        "ssml_text": "<speak><prosody rate='fast'>exotic base unid t5</prosody></speak>"
+    },
+    {
+        "path": "classes/base exotic fractured.mp3",
+        "tts_text": "exotic base fractured",
+        "ssml_text": "<speak><prosody rate='fast'>exotic base fractured</prosody></speak>"
+    },
+    {
+        "path": "classes/base exotic strands.mp3",
+        "tts_text": "exotic base strands",
+        "ssml_text": "<speak><prosody rate='fast'>exotic base strands</prosody></speak>"
+    },
+    {
         "path": "classes/base valuable.mp3",
         "tts_text": "valuable base",
         "ssml_text": "<prosody rate='fast'>valuable base</prosody>"
+    },
+    {
+        "path": "classes/base valuable i86.mp3",
+        "tts_text": "valuable base i86",
+        "ssml_text": "<prosody rate='fast'>valuable base i86</prosody>"
+    },
+    {
+        "path": "classes/base valuable i85.mp3",
+        "tts_text": "valuable base i85",
+        "ssml_text": "<prosody rate='fast'>valuable base i85</prosody>"
+    },
+    {
+        "path": "classes/base valuable i84.mp3",
+        "tts_text": "valuable base i84",
+        "ssml_text": "<prosody rate='fast'>valuable base i84</prosody>"
+    },
+    {
+        "path": "classes/base valuable i83.mp3",
+        "tts_text": "valuable base i83",
+        "ssml_text": "<prosody rate='fast'>valuable base i83</prosody>"
     },
     {
         "path": "classes/belt implicit.mp3",
@@ -776,6 +811,11 @@
         "path": "classes/gems/gem gemcutters recipe.mp3",
         "tts_text": "gemcutter's recipe gem",
         "ssml_text": "<prosody rate='fast'>gemcutter's recipe gem</prosody>"
+    },
+    {
+        "path": "classes/gems/gem imbued.mp3",
+        "tts_text": "imbued gem",
+        "ssml_text": "<prosody rate='fast'>imbued gem</prosody>"
     },
     {
         "path": "classes/gems/gem level 20 20% quality uncorrupted.mp3",
@@ -1438,6 +1478,11 @@
         "ssml_text": "<prosody rate='fast'>un i d tier 5</prosody>"
     },
     {
+        "path": "classes/unid tier veiled.mp3",
+        "tts_text": "unn i d tier veiled",
+        "ssml_text": "<prosody rate='fast'>un i d tier veiled</prosody>"
+    },
+    {
         "path": "classes/unique 1250 dust per slot.mp3",
         "tts_text": "1250 dust per slot",
         "ssml_text": "<prosody rate='fast'>1250 dust per slot</prosody>"
@@ -2090,9 +2135,29 @@
         "ssml_text": "<prosody rate='fast'>shield spell mods</prosody>"
     },
     {
+        "path": "ided/bestiary.mp3",
+        "tts_text": "bestiary mod",
+        "ssml_text": "<prosody rate='fast'>bestiary mod</prosody>"
+    },
+    {
         "path": "ided/boots movespeed.mp3",
         "tts_text": "movespeed boots",
         "ssml_text": "<prosody rate='fast'>movespeed boots</prosody>"
+    },
+    {
+        "path": "ided/flasks/bleed flask.mp3",
+        "tts_text": "bleed mod flask",
+        "ssml_text": "<prosody rate='fast'>bleed mod flask</prosody>"
+    },
+    {
+        "path": "ided/flasks/high tier tincture.mp3",
+        "tts_text": "high tier mod tincture",
+        "ssml_text": "<prosody rate='fast'>high tier mod tincture</prosody>"
+    },
+    {
+        "path": "ided/flasks/high tier utility flask.mp3",
+        "tts_text": "high tier mod utility flask",
+        "ssml_text": "<prosody rate='fast'>high tier mod utility flask</prosody>"
     },
     {
         "path": "ided/delve.mp3",
@@ -2168,6 +2233,36 @@
         "path": "ided/gem level physical.mp3",
         "tts_text": "physical gem level mod",
         "ssml_text": "<prosody rate='fast'>physical gem level mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple amulet.mp3",
+        "tts_text": "amulet high tier mod",
+        "ssml_text": "<prosody rate='fast'>amulet high tier mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple armour.mp3",
+        "tts_text": "armour high tier mod",
+        "ssml_text": "<prosody rate='fast'>armour high tier mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple belt.mp3",
+        "tts_text": "belt high tier mod",
+        "ssml_text": "<prosody rate='fast'>belt high tier mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple caster.mp3",
+        "tts_text": "caster high tier mod",
+        "ssml_text": "<prosody rate='fast'>caster high tier mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple ring.mp3",
+        "tts_text": "ring high tier mod",
+        "ssml_text": "<prosody rate='fast'>ring high tier mod</prosody>"
+    },
+    {
+        "path": "ided/high tier multiple weapon.mp3",
+        "tts_text": "weapon high tier mod",
+        "ssml_text": "<prosody rate='fast'>weapon high tier mod</prosody>"
     },
     {
         "path": "ided/jewel life es.mp3",
@@ -2255,6 +2350,11 @@
         "ssml_text": "<prosody rate='fast'>jewel minion mods</prosody>"
     },
     {
+        "path": "ided/mercenary.mp3",
+        "tts_text": "mercenary mod",
+        "ssml_text": "<prosody rate='fast'>mercenary mod</prosody>"
+    },
+    {
         "path": "ided/resistance life.mp3",
         "tts_text": "life resistance mod",
         "ssml_text": "<prosody rate='fast'>life resistance mod</prosody>"
@@ -2268,6 +2368,11 @@
         "path": "ided/resistance two.mp3",
         "tts_text": "two resistance mod",
         "ssml_text": "<prosody rate='fast'>two resistance mod</prosody>"
+    },
+    {
+        "path": "ided/suppression.mp3",
+        "tts_text": "suppression mod",
+        "ssml_text": "<prosody rate='fast'>suppression mod</prosody>"
     },
     {
         "path": "ided/weapon physical.mp3",
@@ -2287,7 +2392,7 @@
     {
         "path": "ided/weapons/weapon attack elemental.mp3",
         "tts_text": "elemental weapon mods",
-        "ssml_text": "<prosody rate='fast'>physical weapon mods</prosody>"
+        "ssml_text": "<prosody rate='fast'>elemental weapon mods</prosody>"
     },
     {
         "path": "ided/weapons/weapon attack physical.mp3",
@@ -4716,6 +4821,60 @@
         "ssml_text": "<prosody rate='fast'>switch filter</prosody>"
     },
     {
+        "path": "tiers/allflame a tier.mp3",
+        "tts_text": "eigh tier allflame",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier allflame</prosody></speak>",
+        "mixin": "1"
+    },
+    {
+        "path": "tiers/allflame b tier.mp3",
+        "tts_text": "b tier allflame",
+        "ssml_text": "<prosody rate='fast'>b tier allflame</prosody>"
+    },
+    {
+        "path": "tiers/allflame c tier.mp3",
+        "tts_text": "c tier allflame",
+        "ssml_text": "<prosody rate='fast'>c tier allflame</prosody>"
+    },
+    {
+        "path": "tiers/allflame d tier.mp3",
+        "tts_text": "d tier allflame",
+        "ssml_text": "<prosody rate='fast'>d tier allflame</prosody>"
+    },
+    {
+        "path": "tiers/allflame s tier.mp3",
+        "tts_text": "s tier allflame",
+        "ssml_text": "<prosody rate='fast'>s tier allflame</prosody>",
+        "mixin": "6"
+    },
+    {
+        "path": "tiers/base exotic a tier.mp3",
+        "tts_text": "ei tier exotic base",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier exotic base</prosody></speak>",
+        "mixin": "1"
+    },
+    {
+        "path": "tiers/base exotic b tier.mp3",
+        "tts_text": "b tier exotic base",
+        "ssml_text": "<prosody rate='fast'>b tier exotic base</prosody>"
+    },
+    {
+        "path": "tiers/base exotic c tier.mp3",
+        "tts_text": "c tier exotic base",
+        "ssml_text": "<prosody rate='fast'>c tier exotic base</prosody>"
+    },
+    {
+        "path": "tiers/base exotic d tier.mp3",
+        "tts_text": "d tier exotic base",
+        "ssml_text": "<prosody rate='fast'>d tier exotic base</prosody>"
+    },
+    {
+        "path": "tiers/base exotic s tier.mp3",
+        "tts_text": "s tier exotic base",
+        "ssml_text": "<prosody rate='fast'>s tier exotic base</prosody>",
+        "mixin": "6"
+    },
+    {
         "path": "tiers/blight oil a tier.mp3",
         "tts_text": "ei tier blight oil",
         "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier blight oil</prosody></speak>",
@@ -5093,6 +5252,11 @@
         "path": "tiers/fractured d tier.mp3",
         "tts_text": "d tier fractured",
         "ssml_text": "<prosody rate='fast'>d tier fractured</prosody>"
+    },
+    {
+        "path": "tiers/fractured s tier.mp3",
+        "tts_text": "s tier fractured",
+        "ssml_text": "<prosody rate='fast'>s tier fractured</prosody>"
     },
     {
         "path": "tiers/fragment a tier.mp3",
@@ -5620,14 +5784,39 @@
         "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t5</prosody></speak>"
     },
     {
+        "path": "tiers/unid t5 a tier magic.mp3",
+        "tts_text": "eigh tier t5 magic",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t5 magic</prosody></speak>"
+    },
+    {
         "path": "tiers/unid t5 b tier.mp3",
         "tts_text": "b tier t5",
         "ssml_text": "<speak><prosody rate='fast'>b tier t5</prosody></speak>"
     },
     {
+        "path": "tiers/unid t5 b tier magic.mp3",
+        "tts_text": "b tier t5 magic",
+        "ssml_text": "<speak><prosody rate='fast'>b tier t5 magic</prosody></speak>"
+    },
+    {
         "path": "tiers/unid t5 c tier.mp3",
         "tts_text": "c tier t5",
         "ssml_text": "<speak><prosody rate='fast'>c tier t5</prosody></speak>"
+    },
+    {
+        "path": "tiers/unid t5 c tier magic.mp3",
+        "tts_text": "c tier t5 magic",
+        "ssml_text": "<speak><prosody rate='fast'>c tier t5 magic</prosody></speak>"
+    },
+    {
+        "path": "tiers/unid t5 d tier.mp3",
+        "tts_text": "d tier t5",
+        "ssml_text": "<speak><prosody rate='fast'>d tier t5</prosody></speak>"
+    },
+    {
+        "path": "tiers/unid t5 d tier magic.mp3",
+        "tts_text": "d tier t5 magic",
+        "ssml_text": "<speak><prosody rate='fast'>d tier t5 magic</prosody></speak>"
     },
     {
         "path": "tiers/unid t5 s tier.mp3",
@@ -5640,14 +5829,29 @@
         "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t4</prosody></speak>"
     },
     {
+        "path": "tiers/unid t4 a tier magic.mp3",
+        "tts_text": "eigh tier t4 magic",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t4 magic</prosody></speak>"
+    },
+    {
         "path": "tiers/unid t4 b tier.mp3",
         "tts_text": "b tier t4",
         "ssml_text": "<speak><prosody rate='fast'>b tier t4</prosody></speak>"
     },
     {
+        "path": "tiers/unid t4 b tier magic.mp3",
+        "tts_text": "b tier t4 magic",
+        "ssml_text": "<speak><prosody rate='fast'>b tier t4 magic</prosody></speak>"
+    },
+    {
         "path": "tiers/unid t4 c tier.mp3",
         "tts_text": "c tier t4",
         "ssml_text": "<speak><prosody rate='fast'>c tier t4</prosody></speak>"
+    },
+    {
+        "path": "tiers/unid t4 d tier.mp3",
+        "tts_text": "d tier t4",
+        "ssml_text": "<speak><prosody rate='fast'>d tier t4</prosody></speak>"
     },
     {
         "path": "tiers/unid t4 s tier.mp3",
@@ -5658,6 +5862,11 @@
         "path": "tiers/unid t3 a tier.mp3",
         "tts_text": "a tier t3",
         "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t3</prosody></speak>"
+    },
+    {
+        "path": "tiers/unid t3 a tier magic.mp3",
+        "tts_text": "a tier t3 magic",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier t3 magic</prosody></speak>"
     },
     {
         "path": "tiers/unid t3 b tier.mp3",
@@ -5829,6 +6038,33 @@
         "path": "tiers/veiled special mod s tier.mp3",
         "tts_text": "s tier special mod veiled",
         "ssml_text": "<prosody rate='fast'>s tier special mod veiled</prosody>"
+    },
+    {
+        "path": "tiers/viscera a tier.mp3",
+        "tts_text": "eigh tier viscera",
+        "ssml_text": "<speak><prosody rate='fast'><phoneme alphabet='ipa' ph='eɪ'>a</phoneme> tier viscera</prosody></speak>",
+        "mixin": "1"
+    },
+    {
+        "path": "tiers/viscera b tier.mp3",
+        "tts_text": "b tier viscera",
+        "ssml_text": "<prosody rate='fast'>b tier viscera</prosody>"
+    },
+    {
+        "path": "tiers/viscera c tier.mp3",
+        "tts_text": "c tier viscera",
+        "ssml_text": "<prosody rate='fast'>c tier viscera</prosody>"
+    },
+    {
+        "path": "tiers/viscera d tier.mp3",
+        "tts_text": "d tier viscera",
+        "ssml_text": "<prosody rate='fast'>d tier viscera</prosody>"
+    },
+    {
+        "path": "tiers/viscera s tier.mp3",
+        "tts_text": "s tier viscera",
+        "ssml_text": "<prosody rate='fast'>s tier viscera</prosody>",
+        "mixin": "6"
     },
     {
         "path": "tiers/wombgift a tier.mp3",
