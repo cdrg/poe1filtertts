@@ -53,7 +53,6 @@ Replace the "quest item.mp3" file with a file of your choice, eg one from the [V
 ---
 
 # Previews:
-https://github.com/user-attachments/assets/32c669e1-98de-409a-938c-7a9b31b93362
 
 https://github.com/user-attachments/assets/1e735ccf-8bc7-4376-b5bf-983c908b14bf
 
@@ -63,6 +62,6 @@ https://github.com/user-attachments/assets/13806fb0-6da4-4fde-ac89-786d6cccc350
 
 https://github.com/user-attachments/assets/7255c3e9-22e2-44d5-8563-ed34d90f3223
 
-https://github.com/user-attachments/assets/c2eb4632-63e3-4417-858f-36bcc9793940
+https://github.com/user-attachments/assets/ab20c2ab-04fe-42ab-b8cd-5172dd0fd7cf
 
 https://github.com/user-attachments/assets/6452c578-aa83-416a-b2ab-7c2fcb387cc3
